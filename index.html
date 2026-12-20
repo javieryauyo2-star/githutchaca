@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChacaDavid | Cantante de chicha peruana</title>
+<meta name="description" content="ChacaDavid, La Nueva Imagen. Cantante de chicha peruana con música variada para matrimonios, cumpleaños, aniversarios y fiestas. Cotiza por WhatsApp.">
+<meta property="og:title" content="ChacaDavid | Cantante de chicha peruana">
+<meta property="og:description" content="Música variada y chicha peruana para tu evento. Cotiza por WhatsApp.">
+<meta property="og:image" content="logo.png">
+<meta name="theme-color" content="#0b0a0c">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --negro:#0b0a0c;
+    --carbon:#141217;
+    --vino:#6e1224;
+    --oro:#d9aa43;
+    --oro-claro:#f0d089;
+    --marfil:#f4eee3;
+    --gris:#b7ad9d;
+    --linea:rgba(217,170,67,.35);
+    --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+    --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{
+    background:var(--negro);color:var(--marfil);
+    font-family:var(--sans);font-size:17px;line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--oro-claro);outline-offset:3px}
+  .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+  /* ---------- Cabecera ---------- */
+  .cabecera{
+    position:sticky;top:0;z-index:20;
+    background:rgba(11,10,12,.88);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--linea);
+  }
+  .cabecera .wrap{display:flex;align-items:center;gap:28px;padding-block:10px}
+  .marca{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+  .marca img{width:48px;height:48px;object-fit:contain}
+  .marca span{font-family:var(--serif);font-size:1.4rem;font-weight:700;letter-spacing:.01em;color:var(--oro-claro)}
+  .menu{display:flex;gap:28px}
+  .menu a{text-decoration:none;font-size:.95rem;font-weight:500;color:var(--marfil);opacity:.85}
+  .menu a:hover{opacity:1;color:var(--oro-claro)}
+
+  /* ---------- Botones ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;
+    padding:13px 26px;border-radius:2px;
+    font:600 .98rem var(--sans);text-decoration:none;cursor:pointer;
+    border:1px solid var(--oro);transition:background .2s,color .2s;
+  }
+  .btn.oro{background:var(--oro);color:#1a1306}
+  .btn.oro:hover{background:var(--oro-claro)}
+  .btn.linea{background:transparent;color:var(--oro-claro)}
+  .btn.linea:hover{background:var(--oro);color:#1a1306}
+  .btn.chico{padding:9px 18px;font-size:.9rem}
+
+  /* ---------- Inicio ---------- */
+  .inicio{
+    position:relative;overflow:hidden;
+    padding:72px 0 88px;
+    background:
+      radial-gradient(ellipse 60% 70% at 78% 40%, rgba(110,18,36,.55), transparent 70%),
+      radial-gradient(ellipse 50% 50% at 10% 100%, rgba(217,170,67,.10), transparent 70%),
+      var(--negro);
+  }
+  .inicio .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+  .inicio h1{
+    font-family:var(--serif);font-weight:700;
+    font-size:clamp(3.4rem,9vw,6.6rem);line-height:.98;letter-spacing:-.01em;
+    color:var(--marfil);
+  }
+  .inicio .linea-oro{width:84px;height:2px;background:var(--oro);margin:28px 0}
+  .subtitulo{
+    font-family:var(--serif);font-style:italic;font-weight:500;
+    font-size:clamp(1.3rem,3vw,1.75rem);color:var(--oro-claro);line-height:1.3;
+  }
+  .intro{margin-top:20px;max-width:46ch;color:var(--gris);font-size:1.08rem}
+  .acciones{margin-top:36px;display:flex;gap:14px;flex-wrap:wrap}
+
+  .retrato{position:relative;justify-self:center;width:min(420px,100%)}
+  .retrato .arco{
+    aspect-ratio:4/5;border-radius:999px 999px 6px 6px;overflow:hidden;
+    border:1px solid var(--oro);padding:10px;background:var(--carbon);
+  }
+  .retrato .arco div{width:100%;height:100%;border-radius:999px 999px 2px 2px;overflow:hidden}
+  .retrato img.foto{width:100%;height:100%;object-fit:cover;object-position:58% 38%}
+  .sello{
+    position:absolute;left:-36px;bottom:-30px;width:150px;height:150px;
+    border-radius:50%;background:var(--negro);border:1px solid var(--oro);
+    display:grid;place-items:center;padding:14px;
+    box-shadow:0 14px 30px rgba(0,0,0,.55);
+  }
+  .sello img{width:100%;height:100%;object-fit:contain}
+
+  /* ---------- Franja ---------- */
+  .franja{border-block:1px solid var(--linea);background:var(--carbon)}
+  .franja .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+  .franja div{padding:26px 24px;text-align:center}
+  .franja div+div{border-left:1px solid var(--linea)}
+  .franja strong{display:block;font-family:var(--serif);font-size:1.35rem;font-weight:500;color:var(--oro-claro)}
+  .franja span{font-size:.95rem;color:var(--gris)}
+
+  /* ---------- Secciones ---------- */
+  section{padding:96px 0}
+  h2{
+    font-family:var(--serif);font-weight:500;
+    font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.12;
+    color:var(--marfil);max-width:18ch;
+  }
+  h2+p.lead{margin-top:20px}
+  .lead{color:var(--gris);max-width:52ch;font-size:1.08rem}
+  .dos{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:center}
+  .dos.invertido{grid-template-columns:1.15fr .85fr}
+  .texto p+p{margin-top:16px}
+  .texto p{max-width:54ch;color:#ddd5c6}
+  .texto h2{margin-bottom:24px}
+
+  .marco{position:relative}
+  .marco::before{
+    content:"";position:absolute;inset:-14px 14px 14px -14px;
+    border:1px solid var(--oro);border-radius:4px;
+  }
+  .marco img{position:relative;width:100%;border-radius:4px;object-fit:cover}
+  .marco.alto img{aspect-ratio:5/7;object-position:50% 20%}
+  .marco.ancho img{aspect-ratio:5/4}
+
+  /* Repertorio */
+  .repertorio{background:var(--carbon);border-block:1px solid var(--linea)}
+  .tres{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:52px}
+  .tres article{padding:8px 36px 8px 0}
+  .tres article+article{padding-left:36px;border-left:1px solid var(--linea)}
+  .tres h3{font-family:var(--serif);font-weight:500;font-size:1.6rem;color:var(--oro-claro);margin-bottom:10px}
+  .tres p{color:var(--gris)}
+
+  /* Eventos */
+  .eventos ul{list-style:none;margin-top:32px;max-width:480px}
+  .eventos li{
+    padding:15px 0;border-bottom:1px solid var(--linea);
+    font-family:var(--serif);font-size:1.35rem;
+  }
+  .eventos li:first-child{border-top:1px solid var(--linea)}
+  .nota{margin-top:24px;color:var(--gris);max-width:46ch}
+
+  /* Contacto */
+  .contacto{
+    background:
+      radial-gradient(ellipse 60% 80% at 20% 0%, rgba(110,18,36,.45), transparent 70%),
+      var(--negro);
+    border-top:1px solid var(--linea);
+  }
+  .contacto .dos{align-items:start}
+  .datos{margin-top:32px;display:grid;gap:18px}
+  .datos dt{font-size:.9rem;color:var(--gris)}
+  .datos dd{font-family:var(--serif);font-size:1.5rem;color:var(--marfil)}
+  .datos a{text-decoration:none;border-bottom:1px solid var(--oro)}
+  .datos a:hover{color:var(--oro-claro)}
+
+  form{
+    background:var(--carbon);border:1px solid var(--linea);
+    padding:36px;border-radius:4px;display:grid;gap:20px;
+  }
+  form h3{font-family:var(--serif);font-weight:500;font-size:1.6rem}
+  label{display:grid;gap:6px;font-size:.92rem;font-weight:600;color:var(--oro-claro)}
+  input,select,textarea{
+    font:400 1rem var(--sans);color:var(--marfil);
+    background:var(--negro);border:1px solid rgba(244,238,227,.25);
+    border-radius:2px;padding:12px 14px;width:100%;
+  }
+  select option{background:var(--negro)}
+  input::placeholder,textarea::placeholder{color:#7d7568}
+  input:focus,select:focus,textarea:focus{border-color:var(--oro);outline:2px solid rgba(217,170,67,.35);outline-offset:0}
+  .fila{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  form .btn{width:100%;padding:15px}
+  .ayuda{font-size:.88rem;color:var(--gris);text-align:center}
+
+  /* Pie */
+  footer{border-top:1px solid var(--linea);padding:40px 0 100px;background:var(--carbon)}
+  footer .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap;justify-content:space-between}
+  footer .marca span{font-size:1.2rem}
+  footer p{color:var(--gris);font-size:.92rem}
+  footer nav{display:flex;gap:22px}
+  footer nav a{font-size:.92rem;text-decoration:none;color:var(--marfil);opacity:.85}
+  footer nav a:hover{color:var(--oro-claro);opacity:1}
+
+  /* Botón flotante */
+  .flotante{
+    position:fixed;right:20px;bottom:20px;z-index:30;
+    display:flex;align-items:center;gap:10px;
+    background:#1fa855;color:#fff;text-decoration:none;font-weight:700;
+    padding:13px 20px;border-radius:999px;
+    box-shadow:0 10px 26px rgba(0,0,0,.5);
+  }
+  .flotante:hover{background:#25bd62}
+  .flotante svg{width:22px;height:22px;fill:currentColor}
+
+  /* ---------- Móvil ---------- */
+  @media (max-width:900px){
+    .menu{display:none}
+    .inicio{padding:48px 0 80px}
+    .inicio .wrap,.dos,.dos.invertido{grid-template-columns:1fr;gap:56px}
+    .retrato{order:-1;width:min(340px,86%)}
+    .sello{left:-14px;width:120px;height:120px;bottom:-24px}
+    .franja .wrap{grid-template-columns:1fr}
+    .franja div+div{border-left:0;border-top:1px solid var(--linea)}
+    .tres{grid-template-columns:1fr;gap:28px}
+    .tres article,.tres article+article{padding:0;border-left:0}
+    .tres article+article{border-top:1px solid var(--linea);padding-top:28px}
+    section{padding:72px 0}
+    .marco::before{inset:-10px 10px 10px -10px}
+    .marco.alto{width:min(360px,88%);margin-inline:auto}
+  }
+  @media (max-width:520px){
+    .fila{grid-template-columns:1fr}
+    form{padding:24px}
+    .marca span{font-size:1.15rem}
+    .flotante span{display:none}
+    .flotante{padding:14px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .btn{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="ChacaDavid, ir al inicio">
+      <img src="logo.png" alt="">
+      <span>ChacaDavid</span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#conoce">Conócelo</a>
+      <a href="#repertorio">Música</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn oro chico" href="#contacto">Cotizar</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <div class="inicio">
+    <div class="wrap">
+      <div>
+        <h1>ChacaDavid</h1>
+        <div class="linea-oro"></div>
+        <p class="subtitulo">La nueva imagen de la chicha peruana</p>
+        <p class="intro">Cantante de chicha peruana con música variada. Pon el ambiente en tu matrimonio, cumpleaños o fiesta y haz que nadie se quede sentado.</p>
+        <div class="acciones">
+          <a class="btn oro" href="#contacto">Cotizar mi evento</a>
+          <a class="btn linea" href="https://www.tiktok.com/@chacadavid" target="_blank" rel="noopener">Ver su TikTok</a>
+        </div>
+      </div>
+      <div class="retrato">
+        <div class="arco"><div><img class="foto" src="foto-1.jpg" alt="ChacaDavid con gorra blanca y lentes de sol"></div></div>
+        <div class="sello"><img src="logo.png" alt="Logo de ChacaDavid, La Nueva Imagen, música variada"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="franja">
+    <div class="wrap">
+      <div><strong>Chicha peruana</strong><span>El sabor de siempre</span></div>
+      <div><strong>Música variada</strong><span>Repertorio para todos los gustos</span></div>
+      <div><strong>Shows en vivo</strong><span>Para tu fiesta o evento</span></div>
+    </div>
+  </div>
+
+  <section id="conoce">
+    <div class="wrap dos">
+      <div class="marco alto"><img src="foto-2.jpg" alt="ChacaDavid con gorra de flores y polo blanco" loading="lazy"></div>
+      <div class="texto">
+        <h2>La chicha de siempre, con una imagen nueva</h2>
+        <p>ChacaDavid es cantante de chicha peruana. Sube al escenario con energía, voz propia y un repertorio pensado para que el público baile y cante con él.</p>
+        <p>Su propuesta se llama La Nueva Imagen: respeta la esencia de la chicha y le suma una presentación cuidada y cercana con quienes lo escuchan.</p>
+        <!-- COMPLETAR: de dónde es, cuándo empezó a cantar, dónde ha tocado, cuántos años de carrera. -->
+      </div>
+    </div>
+  </section>
+
+  <section id="repertorio" class="repertorio">
+    <div class="wrap">
+      <h2>Un repertorio para toda la noche</h2>
+      <p class="lead">Chicha para empezar la fiesta y música variada para mantenerla encendida hasta el final.</p>
+      <div class="tres">
+        <article>
+          <h3>Chicha peruana</h3>
+          <p>Los ritmos que todos reconocen, con guitarras, timbales y letras que se cantan a coro.</p>
+        </article>
+        <article>
+          <h3>Música variada</h3>
+          <p>Un repertorio amplio para que cada invitado encuentre algo que bailar.</p>
+        </article>
+        <article>
+          <h3>Ambiente de fiesta</h3>
+          <p>Un show cercano, que contagia y deja buenos recuerdos en tu evento.</p>
+        </article>
+      </div>
+      <!-- COMPLETAR: nombres de canciones o temas propios. Si tiene videos, se puede agregar un reproductor aquí. -->
+    </div>
+  </section>
+
+  <section id="eventos" class="eventos">
+    <div class="wrap dos invertido">
+      <div>
+        <h2>Para cada ocasión</h2>
+        <ul>
+          <li>Matrimonios</li>
+          <li>Cumpleaños y quinceaños</li>
+          <li>Aniversarios</li>
+          <li>Fiestas privadas</li>
+          <li>Eventos de empresa</li>
+          <li>Locales y discotecas</li>
+        </ul>
+        <p class="nota">Cuéntale qué evento tienes y te responde con disponibilidad y precio.</p>
+      </div>
+      <div class="marco ancho"><img src="foto-3.jpg" alt="ChacaDavid con polo blanco" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <div class="wrap dos">
+      <div>
+        <h2>Contrata a ChacaDavid</h2>
+        <p class="lead">Llena el formulario y se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+        <dl class="datos">
+          <div>
+            <dt>WhatsApp y llamadas</dt>
+            <dd><a href="https://wa.me/51946590761" target="_blank" rel="noopener">946 590 761</a></dd>
+          </div>
+          <div>
+            <dt>TikTok</dt>
+            <dd><a href="https://www.tiktok.com/@chacadavid" target="_blank" rel="noopener">@chacadavid</a></dd>
+          </div>
+        </dl>
+      </div>
+
+      <form id="form-cotizar" novalidate>
+        <h3>Cotiza tu evento</h3>
+        <label>Tu nombre
+          <input type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Nombre y apellido" required>
+        </label>
+        <div class="fila">
+          <label>Tipo de evento
+            <select id="evento" name="evento">
+              <option>Matrimonio</option>
+              <option>Cumpleaños o quinceaños</option>
+              <option>Aniversario</option>
+              <option>Fiesta privada</option>
+              <option>Evento de empresa</option>
+              <option>Local o discoteca</option>
+              <option>Otro</option>
+            </select>
+          </label>
+          <label>Fecha
+            <input type="date" id="fecha" name="fecha">
+          </label>
+        </div>
+        <label>Lugar del evento
+          <input type="text" id="lugar" name="lugar" placeholder="Distrito y ciudad">
+        </label>
+        <label>Algo más que quieras contarle
+          <textarea id="detalle" name="detalle" rows="3" placeholder="Cantidad de invitados, horas de show, etc."></textarea>
+        </label>
+        <button class="btn oro" type="submit">Enviar por WhatsApp</button>
+        <p class="ayuda" id="aviso">No se envía nada hasta que presiones enviar en WhatsApp.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="marca" href="#inicio">
+      <img src="logo.png" alt="">
+      <span>ChacaDavid</span>
+    </a>
+    <nav aria-label="Pie de página">
+      <a href="#conoce">Conócelo</a>
+      <a href="#repertorio">Música</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <p>La Nueva Imagen. Música variada.</p>
+  </div>
+</footer>
+
+<a class="flotante" href="https://wa.me/51946590761?text=Hola%20ChacaDavid%2C%20quiero%20informaci%C3%B3n%20para%20contratarte." target="_blank" rel="noopener" aria-label="Escribir a ChacaDavid por WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C9.4 3 4 8.38 4 15.01c0 2.27.63 4.4 1.74 6.21L4 29l7.98-1.7a12.04 12.04 0 0 0 4.06.7C22.68 28 28 22.62 28 16c0-6.63-5.32-13-11.96-13Zm0 22a9.9 9.9 0 0 1-3.37-.58l-.5-.18-4.74 1.01 1.02-4.6-.2-.52A9.87 9.87 0 0 1 6.1 15.01C6.1 9.5 10.55 5 16.04 5c5.48 0 9.9 4.5 9.9 10.02 0 5.5-4.42 9.98-9.9 9.98Zm5.43-7.45c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+<script>
+  var NUMERO = "51946590761";
+
+  function fechaLarga(valor) {
+    if (!valor) return "";
+    var p = valor.split("-");
+    return p[2] + "/" + p[1] + "/" + p[0];
+  }
+
+  document.getElementById("form-cotizar").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var nombre = document.getElementById("nombre").value.trim();
+    var aviso = document.getElementById("aviso");
+    if (!nombre) {
+      aviso.textContent = "Escribe tu nombre para poder enviarlo.";
+      aviso.style.color = "#f0d089";
+      document.getElementById("nombre").focus();
+      return;
+    }
+    var evento = document.getElementById("evento").value;
+    var fecha = fechaLarga(document.getElementById("fecha").value);
+    var lugar = document.getElementById("lugar").value.trim();
+    var detalle = document.getElementById("detalle").value.trim();
+
+    var lineas = ["Hola ChacaDavid, soy " + nombre + ". Quiero cotizar un show.", "Evento: " + evento];
+    if (fecha) lineas.push("Fecha: " + fecha);
+    if (lugar) lineas.push("Lugar: " + lugar);
+    if (detalle) lineas.push("Detalle: " + detalle);
+
+    var url = "https://wa.me/" + NUMERO + "?text=" + encodeURIComponent(lineas.join("\n"));
+    window.open(url, "_blank", "noopener");
+  });
+</script>
+</body>
+</html>
